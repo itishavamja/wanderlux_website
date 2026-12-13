@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WanderLux Travel Agency | Personalised Holidays, Guided Tours &amp; Travel Packages</title>
+  <meta name="description" content="WanderLux is a Melbourne travel agency offering personalised holiday planning, guided tours and custom travel packages to domestic and international destinations. Estimate your trip cost online.">
+  <meta name="keywords" content="travel agency Melbourne, holiday packages, guided tours, honeymoon specials, trip cost calculator, WanderLux">
+  <meta name="author" content="WanderLux Travel Agency">
+  <meta name="theme-color" content="#0b2233">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WanderLux Travel Agency">
+  <meta property="og:title" content="WanderLux Travel Agency – Journeys designed around you">
+  <meta property="og:description" content="Personalised holidays, guided tours and custom travel packages across Australia and the world.">
+  <meta property="og:image" content="images/hero-bali.jpg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,700&amp;family=Poppins:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TravelAgency",
+    "name": "WanderLux Travel Agency",
+    "description": "Personalised holiday planning, guided tours and customised travel packages for domestic and international destinations.",
+    "telephone": "+61 3 5550 1234",
+    "email": "hello@wanderlux.com.au",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Level 12, 250 Collins Street",
+      "addressLocality": "Melbourne",
+      "addressRegion": "VIC",
+      "postalCode": "3000",
+      "addressCountry": "AU"
+    },
+    "openingHours": ["Mo-Fr 09:00-18:00", "Sa 10:00-16:00"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo" aria-label="WanderLux Travel Agency – home">
+        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <circle cx="24" cy="24" r="22" fill="#0d6f73"/>
+          <circle cx="24" cy="24" r="16.5" fill="none" stroke="#e0a63a" stroke-width="1.5" stroke-dasharray="2 3"/>
+          <path d="M24 8 L28.5 24 L24 40 L19.5 24 Z" fill="#ffffff"/>
+          <path d="M24 8 L28.5 24 L19.5 24 Z" fill="#e0a63a"/>
+          <circle cx="24" cy="24" r="2.4" fill="#0b2233"/>
+        </svg>
+        <span class="logo-text">Wander<span>Lux</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        <span class="sr-only">Open menu</span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="calculator.html">Trip Calculator</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="appointment.html" class="btn btn-gold btn-sm"><i class="fa-regular fa-calendar-check" aria-hidden="true"></i> Book Appointment</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Hero: rotating banner of featured destinations -->
+    <section class="hero" data-slider aria-roledescription="carousel" aria-label="Featured destinations">
+      <div class="container hero-content">
+        <p class="hero-eyebrow"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Personalised travel from Melbourne</p>
+        <h1>Journeys designed <em>around you</em></h1>
+        <p class="hero-lead">WanderLux creates personalised holidays, expert-guided tours and tailor-made travel packages across Australia and around the world – planned by real people who love to travel.</p>
+        <div class="hero-actions">
+          <a href="calculator.html" class="btn btn-gold"><i class="fa-solid fa-calculator" aria-hidden="true"></i> Estimate your trip</a>
+          <a href="destinations.html" class="btn btn-outline-light">Explore destinations</a>
+        </div>
+      </div>
+
+      <div class="hero-slides">
+        <article class="slide is-active" data-title="Bali, Indonesia" aria-roledescription="slide" aria-label="1 of 4">
+          <img src="images/hero-bali.jpg" alt="Pura Ulun Danu Beratan water temple reflected in a calm lake in Bali" width="1600" height="1067" fetchpriority="high">
+          <div class="slide-caption">
+            <p class="caption-label">Featured destination</p>
+            <h2>Bali, Indonesia</h2>
+            <p>Temples, rice terraces and sunset beaches. 5 days from $1,225 pp.</p>
+            <a href="calculator.html?destination=bali&amp;travellers=2&amp;days=5&amp;style=standard" class="link-arrow">Estimate this trip <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </article>
+        <article class="slide" data-title="Paris, France" aria-roledescription="slide" aria-label="2 of 4">
+          <img src="images/hero-paris.jpg" alt="The Eiffel Tower and the River Seine in Paris at dusk" width="1600" height="1064" loading="lazy">
+          <div class="slide-caption">
+            <p class="caption-label">Featured destination</p>
+            <h2>Paris, France</h2>
+            <p>Café mornings, the Louvre and evening cruises on the Seine. 5 days from $2,100 pp.</p>
+            <a href="calculator.html?destination=paris&amp;travellers=2&amp;days=5&amp;style=standard" class="link-arrow">Estimate this trip <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </article>
+        <article class="slide" data-title="Santorini, Greece" aria-roledescription="slide" aria-label="3 of 4">
+          <img src="images/hero-santorini.jpg" alt="Whitewashed houses on the cliffs of Santorini above the Aegean Sea" width="1600" height="1109" loading="lazy">
+          <div class="slide-caption">
+            <p class="caption-label">Featured destination</p>
+            <h2>Santorini, Greece</h2>
+            <p>Clifftop villages and the Aegean's most famous sunsets. 5 days from $2,050 pp.</p>
+            <a href="calculator.html?destination=santorini&amp;travellers=2&amp;days=5&amp;style=standard" class="link-arrow">Estimate this trip <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </article>
+        <article class="slide" data-title="Tokyo, Japan" aria-roledescription="slide" aria-label="4 of 4">
+          <img src="images/hero-tokyo.jpg" alt="Busy neon-lit shopping street in Tokyo at night" width="1600" height="1038" loading="lazy">
+          <div class="slide-caption">
+            <p class="caption-label">Featured destination</p>
+            <h2>Tokyo, Japan</h2>
+            <p>Neon streets, quiet shrines and world-class food. 5 days from $1,850 pp.</p>
+            <a href="calculator.html?destination=tokyo&amp;travellers=2&amp;days=5&amp;style=standard" class="link-arrow">Estimate this trip <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </article>
+      </div>
+
+      <div class="slider-controls">
+        <div class="container">
+          <button type="button" class="slider-btn" data-slider-prev aria-label="Previous slide"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+          <div class="slider-dots"></div>
+          <button type="button" class="slider-btn" data-slider-next aria-label="Next slide"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+          <button type="button" class="slider-btn" data-slider-pause aria-label="Pause slideshow"><i class="fa-solid fa-pause" aria-hidden="true"></i></button>
+        </div>
+      </div>
+      <p class="sr-only slider-status" aria-live="polite"></p>
+    </section>
+
+    <!-- Introduction to the agency -->
+    <section class="section" aria-labelledby="welcome-title">
+      <div class="container">
+        <div class="split">
+          <div class="split-media reveal reveal-left">
+            <img src="images/planning.jpg" alt="Travel planning flat-lay with a paper map, notebook, camera and backpack" width="1200" height="948" loading="lazy">
+            <div class="media-badge">
+              <i class="fa-solid fa-route" aria-hidden="true"></i>
+              <div>
+                <strong>100% tailor-made</strong>
+                <span>Every itinerary is planned around you</span>
+              </div>
+            </div>
+          </div>
+          <div class="reveal reveal-right">
+            <span class="eyebrow">Welcome to WanderLux</span>
+            <h2 id="welcome-title">Your personal travel planners, from first idea to safe return</h2>
+            <p class="lead">We're a newly established Melbourne travel agency built on one simple idea: no two travellers are the same, so no two trips should be either.</p>
+            <p>Whether you're dreaming of a weekend in Sydney, a family adventure to Uluru or a once-in-a-lifetime honeymoon in the Maldives, our consultants listen first, then design a holiday that fits your interests, pace and budget.</p>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Personalised holiday planning with a dedicated consultant</li>
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Transparent pricing – estimate your trip cost online, any time</li>
+              <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Local guides and trusted partners in every destination</li>
+            </ul>
+            <a href="about.html" class="btn btn-primary">Meet our team <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="stat reveal reveal-zoom">
+            <span class="stat-number" data-count="13">13</span>
+            <span class="stat-label">Hand-picked destinations</span>
+          </div>
+          <div class="stat reveal reveal-zoom" data-delay="100">
+            <span class="stat-number" data-count="4">4</span>
+            <span class="stat-label">Specialist travel services</span>
+          </div>
+          <div class="stat reveal reveal-zoom" data-delay="200">
+            <span class="stat-number" data-count="24" data-suffix="/7">24/7</span>
+            <span class="stat-label">On-trip emergency support</span>
+          </div>
+          <div class="stat reveal reveal-zoom" data-delay="300">
+            <span class="stat-number" data-count="100" data-suffix="%">100%</span>
+            <span class="stat-label">Personalised itineraries</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services overview -->
+    <section class="section section-alt" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">What we do</span>
+          <h2 id="services-title">Travel services for every kind of traveller</h2>
+          <p class="lead">From complete holiday packages to just the flights and hotel, choose as much or as little help as you need.</p>
+        </div>
+        <div class="grid grid-4">
+          <article class="card feature reveal">
+            <div class="icon-circle"><i class="fa-solid fa-suitcase-rolling" aria-hidden="true"></i></div>
+            <h3>Holiday Packages</h3>
+            <p>All-inclusive packages with flights, stays and experiences bundled at one clear price.</p>
+            <a href="destinations.html#holiday-packages" class="link-arrow">Learn more <span class="sr-only">about holiday packages</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </article>
+          <article class="card feature reveal" data-delay="100">
+            <div class="icon-circle"><i class="fa-solid fa-person-hiking" aria-hidden="true"></i></div>
+            <h3>Guided Tours</h3>
+            <p>Small-group and private tours led by experienced local guides who know every hidden gem.</p>
+            <a href="destinations.html#guided-tours" class="link-arrow">Learn more <span class="sr-only">about guided tours</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </article>
+          <article class="card feature reveal" data-delay="200">
+            <div class="icon-circle"><i class="fa-solid fa-plane-departure" aria-hidden="true"></i></div>
+            <h3>Flights &amp; Hotels</h3>
+            <p>Competitive airfares and handpicked accommodation, booked and managed in one place.</p>
+            <a href="destinations.html#flights-hotels" class="link-arrow">Learn more <span class="sr-only">about flights and hotels</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </article>
+          <article class="card feature reveal" data-delay="300">
+            <div class="icon-circle"><i class="fa-solid fa-heart" aria-hidden="true"></i></div>
+            <h3>Honeymoon Specials</h3>
+            <p>Romantic escapes with private dinners, couples' spa treatments and special upgrades.</p>
+            <a href="destinations.html#honeymoon-specials" class="link-arrow">Learn more <span class="sr-only">about honeymoon specials</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular travel packages -->
+    <section class="section" aria-labelledby="packages-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Popular packages</span>
+          <h2 id="packages-title">Our most-loved travel packages</h2>
+          <p class="lead">Prices are per person, twin share, excluding flights. Tap “Estimate” to customise any package in our trip calculator.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card reveal">
+            <div class="card-media">
+              <img src="images/hero-bali.jpg" alt="Bali water temple surrounded by a lake and mountains" width="1600" height="1067" loading="lazy">
+              <span class="badge badge-gold">Best seller</span>
+            </div>
+            <div class="card-body">
+              <ul class="card-meta">
+                <li><i class="fa-regular fa-clock" aria-hidden="true"></i>7 days</li>
+                <li><i class="fa-solid fa-star" aria-hidden="true"></i>Standard</li>
+                <li><i class="fa-solid fa-earth-asia" aria-hidden="true"></i>International</li>
+              </ul>
+              <h3>Bali Bliss Escape</h3>
+              <p>Ubud rice terraces, a sunrise volcano trek and relaxed days on Seminyak's beaches.</p>
+              <div class="card-footer">
+                <p class="price">from <strong>$1,715</strong> per person</p>
+                <a href="calculator.html?destination=bali&amp;travellers=2&amp;days=7&amp;style=standard" class="btn btn-outline btn-sm">Estimate <span class="sr-only">Bali Bliss Escape</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="card reveal" data-delay="100">
+            <div class="card-media">
+              <img src="images/hero-paris.jpg" alt="Eiffel Tower beside the Seine at sunset" width="1600" height="1064" loading="lazy">
+              <span class="badge">Honeymoon favourite</span>
+            </div>
+            <div class="card-body">
+              <ul class="card-meta">
+                <li><i class="fa-regular fa-clock" aria-hidden="true"></i>6 days</li>
+                <li><i class="fa-solid fa-star" aria-hidden="true"></i>Standard</li>
+                <li><i class="fa-solid fa-earth-europe" aria-hidden="true"></i>International</li>
+              </ul>
+              <h3>Parisian Romance</h3>
+              <p>A boutique Left Bank hotel, a Seine dinner cruise and a day trip to Versailles.</p>
+              <div class="card-footer">
+                <p class="price">from <strong>$2,520</strong> per person</p>
+                <a href="calculator.html?destination=paris&amp;travellers=2&amp;days=6&amp;style=standard" class="btn btn-outline btn-sm">Estimate <span class="sr-only">Parisian Romance</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="card reveal" data-delay="200">
+            <div class="card-media">
+              <img src="images/hero-tokyo.jpg" alt="Colourful Tokyo street lined with neon signs" width="1600" height="1038" loading="lazy">
+              <span class="badge">Culture &amp; food</span>
+            </div>
+            <div class="card-body">
+              <ul class="card-meta">
+                <li><i class="fa-regular fa-clock" aria-hidden="true"></i>8 days</li>
+                <li><i class="fa-solid fa-star" aria-hidden="true"></i>Standard</li>
+                <li><i class="fa-solid fa-earth-asia" aria-hidden="true"></i>International</li>
+              </ul>
+              <h3>Tokyo Discovery</h3>
+              <p>Shibuya and Asakusa, a sushi-making class and a bullet-train day trip to Mount Fuji.</p>
+              <div class="card-footer">
+                <p class="price">from <strong>$2,960</strong> per person</p>
+                <a href="calculator.html?destination=tokyo&amp;travellers=2&amp;days=8&amp;style=standard" class="btn btn-outline btn-sm">Estimate <span class="sr-only">Tokyo Discovery</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card-media">
+              <img src="images/maldives.jpg" alt="Aerial view of overwater villas in a turquoise Maldives lagoon" width="900" height="1125" loading="lazy">
+              <span class="badge badge-gold">Luxury</span>
+            </div>
+            <div class="card-body">
+              <ul class="card-meta">
+                <li><i class="fa-regular fa-clock" aria-hidden="true"></i>5 days</li>
+                <li><i class="fa-solid fa-gem" aria-hidden="true"></i>Luxury</li>
+                <li><i class="fa-solid fa-umbrella-beach" aria-hidden="true"></i>International</li>
+              </ul>
+              <h3>Maldives Overwater Luxury</h3>
+              <p>An overwater villa, sunset dolphin cruise and snorkelling over vibrant coral reefs.</p>
+              <div class="card-footer">
+                <p class="price">from <strong>$4,320</strong> per person</p>
+                <a href="calculator.html?destination=maldives&amp;travellers=2&amp;days=5&amp;style=luxury" class="btn btn-outline btn-sm">Estimate <span class="sr-only">Maldives Overwater Luxury</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="card reveal" data-delay="100">
+            <div class="card-media">
+              <img src="images/uluru.jpg" alt="Uluru glowing red under a wide outback sky" width="900" height="623" loading="lazy">
+              <span class="badge">Domestic</span>
+            </div>
+            <div class="card-body">
+              <ul class="card-meta">
+                <li><i class="fa-regular fa-clock" aria-hidden="true"></i>4 days</li>
+                <li><i class="fa-solid fa-star" aria-hidden="true"></i>Standard</li>
+                <li><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>Australia</li>
+              </ul>
+              <h3>Uluru Outback Adventure</h3>
+              <p>Sunrise at Uluru, a Field of Light dinner and a guided walk through Kata Tjuta.</p>
+              <div class="card-footer">
+                <p class="price">from <strong>$1,320</strong> per person</p>
+                <a href="calculator.html?destination=uluru&amp;travellers=2&amp;days=4&amp;style=standard" class="btn btn-outline btn-sm">Estimate <span class="sr-only">Uluru Outback Adventure</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="card reveal" data-delay="200">
+            <div class="card-media">
+              <img src="images/sydney.jpg" alt="Sydney Harbour with the Opera House and ferries on the water" width="900" height="600" loading="lazy">
+              <span class="badge">Weekend escape</span>
+            </div>
+            <div class="card-body">
+              <ul class="card-meta">
+                <li><i class="fa-regular fa-clock" aria-hidden="true"></i>3 days</li>
+                <li><i class="fa-solid fa-wallet" aria-hidden="true"></i>Budget</li>
+                <li><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>Australia</li>
+              </ul>
+              <h3>Sydney Harbour Getaway</h3>
+              <p>A harbour ferry pass, the Bondi to Coogee coastal walk and a show at the Opera House.</p>
+              <div class="card-footer">
+                <p class="price">from <strong>$608</strong> per person</p>
+                <a href="calculator.html?destination=sydney&amp;travellers=2&amp;days=3&amp;style=budget" class="btn btn-outline btn-sm">Estimate <span class="sr-only">Sydney Harbour Getaway</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section section-dark" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">How it works</span>
+          <h2 id="how-title">Planning your next trip in three easy steps</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <h3>Explore</h3>
+            <p>Browse our destinations and services to find the kind of trip that excites you.</p>
+            <a href="destinations.html" class="link-arrow">View destinations <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="step reveal" data-delay="150">
+            <h3>Estimate</h3>
+            <p>Use our Trip Cost Calculator to get an instant estimate based on your travel style.</p>
+            <a href="calculator.html" class="link-arrow">Open the calculator <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="step reveal" data-delay="300">
+            <h3>Book</h3>
+            <p>Request an appointment and a consultant will build your personalised itinerary.</p>
+            <a href="appointment.html" class="link-arrow">Request an appointment <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="section" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band reveal reveal-zoom">
+          <h2 id="cta-title">Ready to start planning?</h2>
+          <p>Tell us where you'd like to go and one of our travel consultants will be in touch within one business day.</p>
+          <div class="cta-actions">
+            <a href="appointment.html" class="btn btn-gold"><i class="fa-regular fa-calendar-check" aria-hidden="true"></i> Book an appointment</a>
+            <a href="contact.html" class="btn btn-outline-light">Contact us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo" aria-label="WanderLux Travel Agency – home">
+          <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+            <circle cx="24" cy="24" r="22" fill="#0d6f73"/>
+            <circle cx="24" cy="24" r="16.5" fill="none" stroke="#e0a63a" stroke-width="1.5" stroke-dasharray="2 3"/>
+            <path d="M24 8 L28.5 24 L24 40 L19.5 24 Z" fill="#ffffff"/>
+            <path d="M24 8 L28.5 24 L19.5 24 Z" fill="#e0a63a"/>
+            <circle cx="24" cy="24" r="2.4" fill="#0b2233"/>
+          </svg>
+          <span class="logo-text">Wander<span>Lux</span></span>
+        </a>
+        <p>Personalised holidays, guided tours and custom travel packages – thoughtfully planned in Melbourne for travellers everywhere.</p>
+        <ul class="social-links">
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="WanderLux on Facebook (opens in a new tab)"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="WanderLux on Instagram (opens in a new tab)"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="WanderLux on YouTube (opens in a new tab)"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></li>
+        </ul>
+      </div>
+      <nav aria-label="Footer">
+        <h2 class="footer-title">Explore</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations &amp; Services</a></li>
+          <li><a href="calculator.html">Trip Cost Calculator</a></li>
+          <li><a href="appointment.html">Appointment Request</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer-title">Services</h2>
+        <ul class="footer-links">
+          <li><a href="destinations.html#holiday-packages">Holiday Packages</a></li>
+          <li><a href="destinations.html#guided-tours">Guided Tours</a></li>
+          <li><a href="destinations.html#flights-hotels">Flights &amp; Hotels</a></li>
+          <li><a href="destinations.html#honeymoon-specials">Honeymoon Specials</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Get in touch</h2>
+        <ul class="footer-links footer-contact">
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><address>Level 12, 250 Collins Street<br>Melbourne VIC 3000</address></li>
+          <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+61355501234">(03) 5550 1234</a></li>
+          <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:hello@wanderlux.com.au">hello@wanderlux.com.au</a></li>
+          <li><i class="fa-regular fa-clock" aria-hidden="true"></i><span>Mon–Fri 9am–6pm, Sat 10am–4pm</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span data-year>2026</span> WanderLux Travel Agency. All rights reserved.</p>
+      <p>Photography from <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | WanderLux Travel Agency, Melbourne</title>
+  <meta name="description" content="Contact WanderLux Travel Agency at Level 12, 250 Collins Street, Melbourne. Call (03) 5550 1234, email hello@wanderlux.com.au or send us a message online.">
+  <meta name="keywords" content="contact WanderLux, Melbourne travel agency address, travel agent phone number">
+  <meta name="author" content="WanderLux Travel Agency">
+  <meta name="theme-color" content="#0b2233">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WanderLux Travel Agency">
+  <meta property="og:title" content="Contact WanderLux Travel Agency">
+  <meta property="og:description" content="Visit, call, email or message our Melbourne travel consultants.">
+  <meta property="og:image" content="images/banner-contact.jpg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,700&amp;family=Poppins:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <script src="js/forms.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo" aria-label="WanderLux Travel Agency – home">
+        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <circle cx="24" cy="24" r="22" fill="#0d6f73"/>
+          <circle cx="24" cy="24" r="16.5" fill="none" stroke="#e0a63a" stroke-width="1.5" stroke-dasharray="2 3"/>
+          <path d="M24 8 L28.5 24 L24 40 L19.5 24 Z" fill="#ffffff"/>
+          <path d="M24 8 L28.5 24 L19.5 24 Z" fill="#e0a63a"/>
+          <circle cx="24" cy="24" r="2.4" fill="#0b2233"/>
+        </svg>
+        <span class="logo-text">Wander<span>Lux</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        <span class="sr-only">Open menu</span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="calculator.html">Trip Calculator</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+          <li><a href="appointment.html" class="btn btn-gold btn-sm"><i class="fa-regular fa-calendar-check" aria-hidden="true"></i> Book Appointment</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-banner">
+      <img class="page-banner-bg" src="images/banner-contact.jpg" alt="" width="1600" height="640" data-parallax>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li><span aria-current="page">Contact</span></li>
+          </ol>
+        </nav>
+        <h1>Contact Us</h1>
+        <p>Questions, ideas or ready to book? Our friendly team is here to help – visit, call, email or send us a message below.</p>
+      </div>
+    </section>
+
+    <!-- Contact details -->
+    <section class="section" aria-labelledby="details-title">
+      <div class="container">
+        <h2 id="details-title" class="sr-only">Our contact details</h2>
+        <div class="grid grid-4">
+          <article class="card contact-card reveal">
+            <div class="icon-circle"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div>
+            <h3>Visit us</h3>
+            <address>Level 12, 250 Collins Street<br>Melbourne VIC 3000</address>
+          </article>
+          <article class="card contact-card reveal" data-delay="100">
+            <div class="icon-circle"><i class="fa-solid fa-phone" aria-hidden="true"></i></div>
+            <h3>Call us</h3>
+            <p><a href="tel:+61355501234">(03) 5550 1234</a></p>
+            <p>24/7 emergency line for travellers</p>
+          </article>
+          <article class="card contact-card reveal" data-delay="200">
+            <div class="icon-circle"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+            <h3>Email us</h3>
+            <p><a href="mailto:hello@wanderlux.com.au">hello@wanderlux.com.au</a></p>
+            <p>We reply within one business day</p>
+          </article>
+          <article class="card contact-card reveal" data-delay="300">
+            <div class="icon-circle"><i class="fa-regular fa-clock" aria-hidden="true"></i></div>
+            <h3>Opening hours</h3>
+            <p>Mon–Fri: 9am – 6pm<br>Sat: 10am – 4pm<br>Sun: Closed</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact form and map -->
+    <section class="section section-alt" aria-label="Send us a message">
+      <div class="container contact-layout">
+        <div class="form-card reveal reveal-left">
+          <h2 id="contact-form-title">Send us a message</h2>
+          <p class="form-note">Fields marked <span class="required" aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required. Your message is emailed straight to our team.</p>
+
+          <form id="contact-form" novalidate aria-labelledby="contact-form-title"
+                data-email-form
+                data-form-type="General enquiry"
+                data-success-message="Thanks, {name}! Your message has been sent. We'll get back to you within one business day.">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="name">Full name <span class="required" aria-hidden="true">*</span></label>
+                <input type="text" id="name" name="name" autocomplete="name" maxlength="60" required data-rule="name" aria-describedby="name-error" data-required-message="Please enter your full name.">
+                <p class="field-error" id="name-error"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email address <span class="required" aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" autocomplete="email" maxlength="100" required data-rule="email" aria-describedby="email-error" data-required-message="Please enter your email address.">
+                <p class="field-error" id="email-error"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone number <span class="field-hint">(optional)</span></label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="20" data-rule="phone" data-label="Phone number" placeholder="e.g. 0412 345 678" aria-describedby="phone-error">
+                <p class="field-error" id="phone-error"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject <span class="required" aria-hidden="true">*</span></label>
+                <select id="subject" name="subject" required aria-describedby="subject-error" data-required-message="Please choose a subject.">
+                  <option value="">Choose a subject</option>
+                  <option value="General enquiry">General enquiry</option>
+                  <option value="Quote request">Quote request</option>
+                  <option value="Existing booking">Question about an existing booking</option>
+                  <option value="Feedback">Feedback</option>
+                  <option value="Partnership">Partnership or media</option>
+                </select>
+                <p class="field-error" id="subject-error"></p>
+              </div>
+
+              <div class="form-group full">
+                <label for="message">Message <span class="required" aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" rows="6" minlength="10" maxlength="1000" required placeholder="How can we help?" aria-describedby="message-count message-error" data-required-message="Please enter your message."></textarea>
+                <p class="char-count" id="message-count">0 / 1000 characters</p>
+                <p class="field-error" id="message-error"></p>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-gold" data-label="Send message">
+                <span class="spinner" aria-hidden="true"></span>
+                <i class="fa-regular fa-paper-plane btn-icon" aria-hidden="true"></i>
+                <span class="btn-label">Send message</span>
+              </button>
+            </div>
+            <p class="form-status" role="status"></p>
+          </form>
+        </div>
+
+        <div class="map-wrap reveal reveal-right">
+          <iframe
+            src="https://maps.google.com/maps?q=250%20Collins%20Street%2C%20Melbourne%20VIC%203000&amp;z=16&amp;output=embed"
+            title="Map showing the WanderLux office at 250 Collins Street, Melbourne"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Good to know</span>
+          <h2 id="faq-title">Frequently asked questions</h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>How accurate is the Trip Cost Calculator?</summary>
+            <p>The calculator uses our current preset rates for daily costs, accommodation and travel style, so it gives a reliable starting point. Your consultant will confirm a final quote based on your exact dates, flights and availability.</p>
+          </details>
+          <details>
+            <summary>Do I have to pay for a consultation?</summary>
+            <p>No. Your first 45-minute consultation is completely free and there's no obligation to book.</p>
+          </details>
+          <details>
+            <summary>Can you plan trips to destinations that aren't listed on the website?</summary>
+            <p>Absolutely. Our featured destinations are just a starting point – we can plan travel almost anywhere in the world.</p>
+          </details>
+          <details>
+            <summary>What happens if my plans change after I book?</summary>
+            <p>Just contact your consultant. We'll handle date changes and cancellations with airlines and hotels for you and explain any fees upfront.</p>
+          </details>
+          <details>
+            <summary>Do you offer travel insurance?</summary>
+            <p>Yes. We can arrange comprehensive travel insurance for every trip, and we strongly recommend it for all international travel.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo" aria-label="WanderLux Travel Agency – home">
+          <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+            <circle cx="24" cy="24" r="22" fill="#0d6f73"/>
+            <circle cx="24" cy="24" r="16.5" fill="none" stroke="#e0a63a" stroke-width="1.5" stroke-dasharray="2 3"/>
+            <path d="M24 8 L28.5 24 L24 40 L19.5 24 Z" fill="#ffffff"/>
+            <path d="M24 8 L28.5 24 L19.5 24 Z" fill="#e0a63a"/>
+            <circle cx="24" cy="24" r="2.4" fill="#0b2233"/>
+          </svg>
+          <span class="logo-text">Wander<span>Lux</span></span>
+        </a>
+        <p>Personalised holidays, guided tours and custom travel packages – thoughtfully planned in Melbourne for travellers everywhere.</p>
+        <ul class="social-links">
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="WanderLux on Facebook (opens in a new tab)"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="WanderLux on Instagram (opens in a new tab)"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="WanderLux on YouTube (opens in a new tab)"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></li>
+        </ul>
+      </div>
+      <nav aria-label="Footer">
+        <h2 class="footer-title">Explore</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations &amp; Services</a></li>
+          <li><a href="calculator.html">Trip Cost Calculator</a></li>
+          <li><a href="appointment.html">Appointment Request</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer-title">Services</h2>
+        <ul class="footer-links">
+          <li><a href="destinations.html#holiday-packages">Holiday Packages</a></li>
+          <li><a href="destinations.html#guided-tours">Guided Tours</a></li>
+          <li><a href="destinations.html#flights-hotels">Flights &amp; Hotels</a></li>
+          <li><a href="destinations.html#honeymoon-specials">Honeymoon Specials</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Get in touch</h2>
+        <ul class="footer-links footer-contact">
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><address>Level 12, 250 Collins Street<br>Melbourne VIC 3000</address></li>
+          <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+61355501234">(03) 5550 1234</a></li>
+          <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:hello@wanderlux.com.au">hello@wanderlux.com.au</a></li>
+          <li><i class="fa-regular fa-clock" aria-hidden="true"></i><span>Mon–Fri 9am–6pm, Sat 10am–4pm</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span data-year>2026</span> WanderLux Travel Agency. All rights reserved.</p>
+      <p>Photography from <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></p>
+    </div>
+  </footer>
+</body>
+</html>

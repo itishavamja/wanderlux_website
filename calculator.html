@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trip Cost Calculator – Estimate Your Holiday | WanderLux Travel Agency</title>
+  <meta name="description" content="Use the free WanderLux Trip Cost Calculator to estimate your holiday cost instantly by destination, number of travellers, trip length and Budget, Standard or Luxury travel style.">
+  <meta name="keywords" content="trip cost calculator, holiday cost estimate, travel budget calculator, WanderLux">
+  <meta name="author" content="WanderLux Travel Agency">
+  <meta name="theme-color" content="#0b2233">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WanderLux Travel Agency">
+  <meta property="og:title" content="Trip Cost Calculator – WanderLux Travel Agency">
+  <meta property="og:description" content="Estimate the cost of your next holiday in seconds.">
+  <meta property="og:image" content="images/banner-calculator.jpg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,700&amp;family=Poppins:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <script src="js/calculator.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo" aria-label="WanderLux Travel Agency – home">
+        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <circle cx="24" cy="24" r="22" fill="#0d6f73"/>
+          <circle cx="24" cy="24" r="16.5" fill="none" stroke="#e0a63a" stroke-width="1.5" stroke-dasharray="2 3"/>
+          <path d="M24 8 L28.5 24 L24 40 L19.5 24 Z" fill="#ffffff"/>
+          <path d="M24 8 L28.5 24 L19.5 24 Z" fill="#e0a63a"/>
+          <circle cx="24" cy="24" r="2.4" fill="#0b2233"/>
+        </svg>
+        <span class="logo-text">Wander<span>Lux</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        <span class="sr-only">Open menu</span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="calculator.html" aria-current="page">Trip Calculator</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="appointment.html" class="btn btn-gold btn-sm"><i class="fa-regular fa-calendar-check" aria-hidden="true"></i> Book Appointment</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-banner">
+      <img class="page-banner-bg" src="images/banner-calculator.jpg" alt="" width="1600" height="640" data-parallax>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li><span aria-current="page">Trip Cost Calculator</span></li>
+          </ol>
+        </nav>
+        <h1>Trip Cost Calculator</h1>
+        <p>Tell us where you'd like to go and how you like to travel, and we'll estimate your trip cost instantly.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-label="Trip cost calculator">
+      <div class="container calc-layout">
+        <div class="form-card reveal">
+          <h2 id="calc-form-title">Plan your trip</h2>
+          <p class="form-note">Fields marked <span class="required" aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required. All prices are in Australian dollars (AUD).</p>
+
+          <form id="trip-calculator" novalidate aria-labelledby="calc-form-title">
+            <div class="form-grid">
+              <div class="form-group full">
+                <label for="destination">Destination <span class="required" aria-hidden="true">*</span></label>
+                <select id="destination" name="destination" required aria-describedby="destination-error" data-required-message="Please choose a destination.">
+                  <option value="">Select a destination</option>
+                  <!-- Options are generated from the DESTINATIONS data in calculator.js -->
+                </select>
+                <p class="field-error" id="destination-error"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="travellers">Number of travellers <span class="required" aria-hidden="true">*</span></label>
+                <div class="stepper">
+                  <button type="button" data-step="-1" data-target="travellers" aria-label="Decrease number of travellers"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+                  <input type="number" id="travellers" name="travellers" value="2" min="1" max="20" step="1" inputmode="numeric" required data-rule="integer" aria-describedby="travellers-hint travellers-error">
+                  <button type="button" data-step="1" data-target="travellers" aria-label="Increase number of travellers"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+                </div>
+                <p class="field-hint" id="travellers-hint">1 to 20 travellers. Rooms are twin share.</p>
+                <p class="field-error" id="travellers-error"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="days">Number of days <span class="required" aria-hidden="true">*</span></label>
+                <div class="stepper">
+                  <button type="button" data-step="-1" data-target="days" aria-label="Decrease number of days"><i class="fa-solid fa-minus" aria-hidden="true"></i></button>
+                  <input type="number" id="days" name="days" value="5" min="1" max="60" step="1" inputmode="numeric" required data-rule="integer" aria-describedby="days-hint days-error">
+                  <button type="button" data-step="1" data-target="days" aria-label="Increase number of days"><i class="fa-solid fa-plus" aria-hidden="true"></i></button>
+                </div>
+                <p class="field-hint" id="days-hint">1 to 60 days.</p>
+                <p class="field-error" id="days-error"></p>
+              </div>
+
+              <fieldset class="form-group full">
+                <legend>Travel style <span class="required" aria-hidden="true">*</span></legend>
+                <div class="style-options">
+                  <div class="style-option">
+                    <input type="radio" id="style-budget" name="style" value="budget">
+                    <label for="style-budget">
+                      <i class="fa-solid fa-wallet" aria-hidden="true"></i>
+                      <span class="style-name">Budget</span>
+                      <span class="style-desc">3-star stays and shared tours (×0.75)</span>
+                    </label>
+                  </div>
+                  <div class="style-option">
+                    <input type="radio" id="style-standard" name="style" value="standard" checked>
+                    <label for="style-standard">
+                      <i class="fa-solid fa-star" aria-hidden="true"></i>
+                      <span class="style-name">Standard</span>
+                      <span class="style-desc">4-star hotels and popular experiences (×1.0)</span>
+                    </label>
+                  </div>
+                  <div class="style-option">
+                    <input type="radio" id="style-luxury" name="style" value="luxury">
+                    <label for="style-luxury">
+                      <i class="fa-solid fa-gem" aria-hidden="true"></i>
+                      <span class="style-name">Luxury</span>
+                      <span class="style-desc">5-star resorts and private guides (×1.6)</span>
+                    </label>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="form-group full">
+                <legend>Optional extras</legend>
+                <div class="extras">
+                  <label class="check-option">
+                    <input type="checkbox" name="extras" value="flights">
+                    <span>Return economy flights <small>From Melbourne – price varies by destination</small></span>
+                  </label>
+                  <label class="check-option">
+                    <input type="checkbox" name="extras" value="insurance">
+                    <span>Comprehensive travel insurance <small>$65 per traveller</small></span>
+                  </label>
+                  <label class="check-option">
+                    <input type="checkbox" name="extras" value="transfers">
+                    <span>Private airport transfers <small>$80 per trip</small></span>
+                  </label>
+                  <label class="check-option">
+                    <input type="checkbox" name="extras" value="tours">
+                    <span>Two guided day tours <small>$120 per traveller</small></span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="form-group full">
+                <label for="budget">Your total budget (optional)</label>
+                <input type="number" id="budget" name="budget" min="0" max="1000000" step="1" inputmode="numeric" placeholder="e.g. 3000" data-label="Budget" aria-describedby="budget-hint budget-error">
+                <p class="field-hint" id="budget-hint">We'll let you know whether the estimate fits within your budget.</p>
+                <p class="field-error" id="budget-error"></p>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-gold"><i class="fa-solid fa-calculator" aria-hidden="true"></i> Calculate my trip</button>
+              <button type="reset" class="btn btn-outline"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Reset</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="result-card reveal reveal-right" data-delay="150" aria-labelledby="result-title">
+          <h2 id="result-title">Your trip estimate</h2>
+
+          <div id="result-placeholder" class="result-placeholder">
+            <i class="fa-solid fa-earth-oceania" aria-hidden="true"></i>
+            <p>Choose your destination, travellers, days and travel style, then press <strong>Calculate my trip</strong> to see your estimate here.</p>
+          </div>
+
+          <div id="result-content" hidden>
+            <p class="result-total" id="result-total">$0</p>
+            <p class="result-per-person" id="result-per-person"></p>
+            <p class="result-note" id="result-note"></p>
+
+            <table class="breakdown">
+              <caption class="sr-only">Cost breakdown</caption>
+              <tbody id="breakdown-body"></tbody>
+              <tfoot>
+                <tr>
+                  <th scope="row">Total estimate</th>
+                  <td id="breakdown-total"></td>
+                </tr>
+              </tfoot>
+            </table>
+
+            <p class="budget-msg" id="budget-msg" hidden></p>
+
+            <div class="result-actions">
+              <a href="appointment.html" id="book-trip-link" class="btn btn-gold btn-block"><i class="fa-regular fa-calendar-check" aria-hidden="true"></i> Book a consultation for this trip</a>
+              <button type="button" id="print-estimate" class="btn btn-outline-light btn-block"><i class="fa-solid fa-print" aria-hidden="true"></i> Print estimate</button>
+            </div>
+            <p class="result-disclaimer">This is an estimate based on our preset rates. Your consultant will confirm a final quote based on travel dates and availability.</p>
+          </div>
+
+          <p class="sr-only" id="calc-announce" aria-live="polite"></p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Transparent pricing explanation -->
+    <section class="section" aria-labelledby="how-calc-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Transparent pricing</span>
+          <h2 id="how-calc-title">How we calculate your estimate</h2>
+          <p class="lead">No hidden fees. Your estimate combines daily costs per traveller, twin-share accommodation and a multiplier for your chosen travel style.</p>
+        </div>
+
+        <pre class="formula reveal"><code>Total = ((Daily rate × Travellers × Days) + (Room rate × Rooms × Days)) × Style multiplier + Extras
+
+Example: 2 travellers to Bali for 5 days, Standard
+       = ((150 × 2 × 5) + (190 × 1 × 5)) × 1.0 = $2,450</code></pre>
+
+        <div class="table-wrap reveal">
+          <table class="rates-table">
+            <caption>Preset rates by destination (AUD)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Destination</th>
+                <th scope="col">Region</th>
+                <th scope="col">Daily rate per traveller</th>
+                <th scope="col">Room rate per night</th>
+                <th scope="col">Return flight per traveller</th>
+              </tr>
+            </thead>
+            <tbody id="rates-body">
+              <!-- Rows are generated from the DESTINATIONS data in calculator.js -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo" aria-label="WanderLux Travel Agency – home">
+          <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+            <circle cx="24" cy="24" r="22" fill="#0d6f73"/>
+            <circle cx="24" cy="24" r="16.5" fill="none" stroke="#e0a63a" stroke-width="1.5" stroke-dasharray="2 3"/>
+            <path d="M24 8 L28.5 24 L24 40 L19.5 24 Z" fill="#ffffff"/>
+            <path d="M24 8 L28.5 24 L19.5 24 Z" fill="#e0a63a"/>
+            <circle cx="24" cy="24" r="2.4" fill="#0b2233"/>
+          </svg>
+          <span class="logo-text">Wander<span>Lux</span></span>
+        </a>
+        <p>Personalised holidays, guided tours and custom travel packages – thoughtfully planned in Melbourne for travellers everywhere.</p>
+        <ul class="social-links">
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="WanderLux on Facebook (opens in a new tab)"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="WanderLux on Instagram (opens in a new tab)"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="WanderLux on YouTube (opens in a new tab)"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></li>
+        </ul>
+      </div>
+      <nav aria-label="Footer">
+        <h2 class="footer-title">Explore</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations &amp; Services</a></li>
+          <li><a href="calculator.html">Trip Cost Calculator</a></li>
+          <li><a href="appointment.html">Appointment Request</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer-title">Services</h2>
+        <ul class="footer-links">
+          <li><a href="destinations.html#holiday-packages">Holiday Packages</a></li>
+          <li><a href="destinations.html#guided-tours">Guided Tours</a></li>
+          <li><a href="destinations.html#flights-hotels">Flights &amp; Hotels</a></li>
+          <li><a href="destinations.html#honeymoon-specials">Honeymoon Specials</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Get in touch</h2>
+        <ul class="footer-links footer-contact">
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><address>Level 12, 250 Collins Street<br>Melbourne VIC 3000</address></li>
+          <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+61355501234">(03) 5550 1234</a></li>
+          <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:hello@wanderlux.com.au">hello@wanderlux.com.au</a></li>
+          <li><i class="fa-regular fa-clock" aria-hidden="true"></i><span>Mon–Fri 9am–6pm, Sat 10am–4pm</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span data-year>2026</span> WanderLux Travel Agency. All rights reserved.</p>
+      <p>Photography from <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></p>
+    </div>
+  </footer>
+</body>
+</html>
